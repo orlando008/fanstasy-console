@@ -1,0 +1,518 @@
+{
+ "colors": {
+  "AMBER": 13,
+  "BLUE": 15,
+  "CYAN": 7,
+  "DAMBER": 117,
+  "DCYAN": 8,
+  "DGREEN": 10,
+  "DIM": 4,
+  "DPURPLE": 116,
+  "DRED": 115,
+  "GLASS": 200,
+  "GLASSC": 202,
+  "GLASSR": 201,
+  "GREEN": 9,
+  "GREY": 5,
+  "INK": 1,
+  "LIME": 113,
+  "LOW": 3,
+  "MAGENTA": 11,
+  "ORANGE": 114,
+  "PANEL": 2,
+  "PURPLE": 14,
+  "RED": 12,
+  "WHITE": 6
+ },
+ "gradients": [
+  "bios",
+  "void"
+ ],
+ "palettes": {
+  "bg1": {
+   "base": 16,
+   "colors": {
+    "amber0": 12,
+    "amber1": 13,
+    "amber2": 14,
+    "cy0": 6,
+    "cy1": 7,
+    "hot": 15,
+    "mg0": 8,
+    "mg1": 9,
+    "pad0": 3,
+    "pad1": 4,
+    "pad2": 5,
+    "rd0": 10,
+    "rd1": 11,
+    "trace": 1,
+    "via": 2
+   }
+  },
+  "bg2": {
+   "base": 32,
+   "colors": {
+    "amber0": 12,
+    "amber1": 13,
+    "amber2": 14,
+    "cy0": 6,
+    "cy1": 7,
+    "hot": 15,
+    "mg0": 8,
+    "mg1": 9,
+    "pad0": 3,
+    "pad1": 4,
+    "pad2": 5,
+    "rd0": 10,
+    "rd1": 11,
+    "trace": 1,
+    "via": 2
+   }
+  },
+  "bg3": {
+   "base": 48,
+   "colors": {
+    "amber0": 12,
+    "amber1": 13,
+    "amber2": 14,
+    "cy0": 6,
+    "cy1": 7,
+    "hot": 15,
+    "mg0": 8,
+    "mg1": 9,
+    "pad0": 3,
+    "pad1": 4,
+    "pad2": 5,
+    "rd0": 10,
+    "rd1": 11,
+    "trace": 1,
+    "via": 2
+   }
+  },
+  "bg4": {
+   "base": 64,
+   "colors": {
+    "amber0": 12,
+    "amber1": 13,
+    "amber2": 14,
+    "cy0": 6,
+    "cy1": 7,
+    "hot": 15,
+    "mg0": 8,
+    "mg1": 9,
+    "pad0": 3,
+    "pad1": 4,
+    "pad2": 5,
+    "rd0": 10,
+    "rd1": 11,
+    "trace": 1,
+    "via": 2
+   }
+  },
+  "bg5": {
+   "base": 80,
+   "colors": {
+    "edge": 7,
+    "halo": 9,
+    "neon0": 1,
+    "neon1": 2,
+    "neon2": 3,
+    "neon3": 4,
+    "neon4": 5,
+    "neon5": 6,
+    "shadow": 8
+   }
+  },
+  "bg6": {
+   "base": 96,
+   "colors": {
+    "dot": 3,
+    "frame0": 4,
+    "frame1": 5,
+    "frame2": 6,
+    "grid": 2,
+    "scan": 1
+   }
+  },
+  "spr0": {
+   "base": 128,
+   "colors": {
+    "am0": 12,
+    "am1": 13,
+    "am2": 14,
+    "cy0": 2,
+    "cy1": 3,
+    "cy2": 4,
+    "cy3": 5,
+    "cy4": 6,
+    "gr0": 8,
+    "gr1": 9,
+    "gr2": 10,
+    "gr3": 11,
+    "ink": 1,
+    "white": 7
+   }
+  },
+  "spr1": {
+   "base": 144,
+   "colors": {
+    "eye": 13,
+    "fire0": 7,
+    "fire1": 8,
+    "fire2": 9,
+    "ink": 1,
+    "rd0": 2,
+    "rd1": 3,
+    "rd2": 4,
+    "rd3": 5,
+    "rd4": 6,
+    "st0": 10,
+    "st1": 11,
+    "st2": 12
+   }
+  },
+  "spr2": {
+   "base": 160,
+   "colors": {
+    "ink": 1,
+    "mg0": 2,
+    "mg1": 3,
+    "mg2": 4,
+    "mg3": 5,
+    "mg4": 6,
+    "pu0": 7,
+    "pu1": 8,
+    "pu2": 9,
+    "pu3": 10,
+    "rd0": 12,
+    "rd1": 13,
+    "white": 11
+   }
+  },
+  "spr3": {
+   "base": 176,
+   "colors": {
+    "am0": 12,
+    "am1": 13,
+    "cy0": 5,
+    "cy1": 6,
+    "cy2": 7,
+    "fire0": 14,
+    "fire1": 15,
+    "gr0": 8,
+    "gr1": 9,
+    "mg0": 10,
+    "mg1": 11,
+    "st0": 1,
+    "st1": 2,
+    "st2": 3,
+    "st3": 4
+   }
+  },
+  "spr4": {
+   "base": 192,
+   "colors": {
+    "glow0": 1,
+    "glow1": 2,
+    "glow2": 3,
+    "glow3": 4,
+    "glow4": 5
+   }
+  },
+  "spr5": {
+   "base": 208,
+   "colors": {
+    "am0": 12,
+    "am1": 13,
+    "cy0": 5,
+    "cy1": 6,
+    "cy2": 7,
+    "fire0": 14,
+    "fire1": 15,
+    "gr0": 8,
+    "gr1": 9,
+    "mg0": 10,
+    "mg1": 11,
+    "st0": 1,
+    "st1": 2,
+    "st2": 3,
+    "st3": 4
+   }
+  },
+  "spr6": {
+   "base": 224,
+   "colors": {
+    "am0": 11,
+    "am1": 12,
+    "am2": 13,
+    "cy0": 5,
+    "cy1": 6,
+    "cy2": 7,
+    "ink": 1,
+    "mg0": 8,
+    "mg1": 9,
+    "mg2": 10,
+    "st0": 2,
+    "st1": 3,
+    "st2": 4,
+    "white": 14
+   }
+  },
+  "spr7": {
+   "base": 240,
+   "colors": {
+    "cy0": 10,
+    "cy1": 11,
+    "cy2": 12,
+    "gold0": 4,
+    "gold1": 5,
+    "gold2": 6,
+    "grey0": 7,
+    "grey1": 8,
+    "grey2": 9,
+    "rd0": 1,
+    "rd1": 2,
+    "rd2": 3,
+    "white": 13
+   }
+  }
+ },
+ "scenes": {
+  "arena": {
+   "h": 28,
+   "mx": 0,
+   "my": 0,
+   "pal": 1,
+   "w": 32
+  },
+  "bios": {
+   "h": 28,
+   "mx": 32,
+   "my": 0,
+   "pal": 6,
+   "w": 32
+  },
+  "logo": {
+   "h": 9,
+   "mx": 0,
+   "my": 32,
+   "pal": 5,
+   "w": 32
+  }
+ },
+ "sprites": {
+  "boom0": {
+   "pal": 7,
+   "size": 16,
+   "tile": 748
+  },
+  "boom1": {
+   "pal": 7,
+   "size": 16,
+   "tile": 750
+  },
+  "boom2": {
+   "pal": 7,
+   "size": 16,
+   "tile": 768
+  },
+  "boom3": {
+   "pal": 7,
+   "size": 16,
+   "tile": 770
+  },
+  "boss0": {
+   "pal": 1,
+   "size": 32,
+   "tile": 640
+  },
+  "boss1": {
+   "pal": 1,
+   "size": 32,
+   "tile": 644
+  },
+  "cycle": {
+   "pal": 0,
+   "size": 8,
+   "tile": 585
+  },
+  "daemon0": {
+   "pal": 0,
+   "size": 16,
+   "tile": 576
+  },
+  "daemon1": {
+   "pal": 0,
+   "size": 16,
+   "tile": 578
+  },
+  "daemon2": {
+   "pal": 0,
+   "size": 16,
+   "tile": 580
+  },
+  "daemon3": {
+   "pal": 0,
+   "size": 16,
+   "tile": 582
+  },
+  "data": {
+   "pal": 0,
+   "size": 8,
+   "tile": 584
+  },
+  "glow": {
+   "pal": 4,
+   "size": 32,
+   "tile": 588
+  },
+  "ico_gc": {
+   "pal": 6,
+   "size": 16,
+   "tile": 738
+  },
+  "ico_magnet": {
+   "pal": 6,
+   "size": 16,
+   "tile": 744
+  },
+  "ico_overclk": {
+   "pal": 6,
+   "size": 16,
+   "tile": 742
+  },
+  "ico_prism": {
+   "pal": 6,
+   "size": 16,
+   "tile": 740
+  },
+  "ico_pulse": {
+   "pal": 6,
+   "size": 16,
+   "tile": 718
+  },
+  "ico_scatter": {
+   "pal": 6,
+   "size": 16,
+   "tile": 736
+  },
+  "ico_thrust": {
+   "pal": 6,
+   "size": 16,
+   "tile": 746
+  },
+  "nvram": {
+   "pal": 0,
+   "size": 8,
+   "tile": 586
+  },
+  "packet0": {
+   "pal": 1,
+   "size": 8,
+   "tile": 587
+  },
+  "packet1": {
+   "pal": 1,
+   "size": 8,
+   "tile": 600
+  },
+  "ring": {
+   "pal": 7,
+   "size": 16,
+   "tile": 772
+  },
+  "rogue0": {
+   "pal": 2,
+   "size": 16,
+   "tile": 616
+  },
+  "rogue1": {
+   "pal": 2,
+   "size": 16,
+   "tile": 618
+  },
+  "rootkit0": {
+   "pal": 2,
+   "size": 32,
+   "tile": 648
+  },
+  "rootkit1": {
+   "pal": 2,
+   "size": 32,
+   "tile": 652
+  },
+  "spy0": {
+   "pal": 1,
+   "size": 16,
+   "tile": 612
+  },
+  "spy1": {
+   "pal": 1,
+   "size": 16,
+   "tile": 614
+  },
+  "thread": {
+   "pal": 2,
+   "size": 8,
+   "tile": 603
+  },
+  "trojan0": {
+   "pal": 1,
+   "size": 16,
+   "tile": 608
+  },
+  "trojan1": {
+   "pal": 1,
+   "size": 16,
+   "tile": 610
+  },
+  "twr_firewall": {
+   "pal": 3,
+   "size": 16,
+   "tile": 706
+  },
+  "twr_ice": {
+   "pal": 3,
+   "size": 16,
+   "tile": 708
+  },
+  "twr_rail": {
+   "pal": 3,
+   "size": 16,
+   "tile": 712
+  },
+  "twr_scanner": {
+   "pal": 3,
+   "size": 16,
+   "tile": 710
+  },
+  "twr_sentry": {
+   "pal": 3,
+   "size": 16,
+   "tile": 704
+  },
+  "twr_shield": {
+   "pal": 3,
+   "size": 16,
+   "tile": 714
+  },
+  "twr_tracker": {
+   "pal": 3,
+   "size": 16,
+   "tile": 716
+  },
+  "worm_head": {
+   "pal": 1,
+   "size": 8,
+   "tile": 601
+  },
+  "worm_seg": {
+   "pal": 1,
+   "size": 8,
+   "tile": 602
+  }
+ },
+ "tiles": {},
+ "used": 763,
+ "version": 1
+}
