@@ -321,6 +321,16 @@
       "png": "carts/westward-wagon.nova.png"
     },
     {
+      "name": "daemon-defender",
+      "title": "Daemon Defender",
+      "author": "Jaret",
+      "description": "Defend a compromised mainframe. Steer the Daemon as its hotfixes fire by themselves, collect Data and Cycles, and build towers in the Gateway, Registry and Kernel sockets in the BIOS shop between waves, while threats mutate into Rogue Processes and Rootkits as they break through.",
+      "genre": "Strategy",
+      "players": "1",
+      "label": "carts/labels/daemon-defender.png",
+      "png": null
+    },
+    {
       "name": "street",
       "title": "Street",
       "author": "NOVA-16",
