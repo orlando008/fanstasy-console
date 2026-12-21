@@ -10,7 +10,7 @@
 // The main site and each pull request's preview (pr/<n>/, on the same origin) have a worker each, with its own copy:
 // the main site's leaves pr/ alone.
 
-const VERSION = 'd05fdc3a02f0';
+const VERSION = '664a5b482308';
 const FILES = [
   "./",
   "carts/alien-swarm.nova",
@@ -49,6 +49,7 @@ const FILES = [
   "carts/labels/mode7.png",
   "carts/labels/moto-crosser.png",
   "carts/labels/neon-drift.png",
+  "carts/labels/nova-squadron.png",
   "carts/labels/operation-ironstorm.png",
   "carts/labels/parallax.png",
   "carts/labels/planet-racers.png",
@@ -76,6 +77,7 @@ const FILES = [
   "carts/mode7.nova",
   "carts/moto-crosser.nova",
   "carts/neon-drift.nova",
+  "carts/nova-squadron.nova",
   "carts/operation-ironstorm.nova",
   "carts/parallax.nova",
   "carts/planet-racers.nova",

@@ -41,6 +41,16 @@
       "png": "carts/neon-drift.nova.png"
     },
     {
+      "name": "nova-squadron",
+      "title": "Nova Squadron",
+      "author": "Justin Fuller",
+      "description": "Pilot the NS-7 interceptor through six military sci-fi missions. Spend battlefield energy on modular weapons and defenses, break enemy formations, and defeat massive warships.",
+      "genre": "Arcade",
+      "players": "1",
+      "label": "carts/labels/nova-squadron.png",
+      "png": "carts/nova-squadron.nova.png"
+    },
+    {
       "name": "operation-ironstorm",
       "title": "Operation Ironstorm",
       "author": "Independent Game Project",
