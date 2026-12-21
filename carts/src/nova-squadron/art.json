@@ -1,0 +1,366 @@
+{
+ "colors": {
+  "BEAM_CORE": 111,
+  "BEAM_HALO": 112,
+  "DECK_BEVEL": 117,
+  "DECK_DARK": 115,
+  "DECK_METAL": 116,
+  "DECK_PANEL": 118,
+  "DECK_STRIPE": 119,
+  "DRONE_FIRE": 114,
+  "GLASS": 200,
+  "GLINT": 107,
+  "HUD": 97,
+  "HUD_ACCENT": 108,
+  "HUD_DIM": 99,
+  "HUD_GOLD": 104,
+  "HUD_TRACK": 100,
+  "HUD_WHITE": 103,
+  "HULL_CORE": 126,
+  "HULL_DARK": 121,
+  "HULL_EDGE": 120,
+  "HULL_LIGHT": 123,
+  "HULL_RED": 125,
+  "HULL_STEEL": 122,
+  "HULL_TRIM": 124,
+  "PANEL_EDGE": 98,
+  "PICKUP": 109,
+  "PICKUP_HALO": 110,
+  "ROCKET_TRAIL": 113,
+  "SHOT": 101,
+  "SHOT_HALO": 105,
+  "THREAT": 102,
+  "THREAT_HALO": 106
+ },
+ "gradients": [
+  "void"
+ ],
+ "palettes": {
+  "bg1": {
+   "base": 16,
+   "colors": {
+    "nebula0": 1,
+    "nebula1": 2,
+    "nebula2": 3,
+    "nebula3": 4,
+    "nebula4": 5,
+    "nebula5": 6,
+    "planet0": 10,
+    "planet1": 11,
+    "planet2": 12,
+    "planet3": 13,
+    "planet4": 14,
+    "planet5": 15,
+    "star0": 7,
+    "star1": 8,
+    "star2": 9
+   }
+  },
+  "bg2": {
+   "base": 32,
+   "colors": {
+    "light0": 6,
+    "light1": 7,
+    "light2": 8,
+    "metal0": 1,
+    "metal1": 2,
+    "metal2": 3,
+    "metal3": 4,
+    "metal4": 5,
+    "red0": 9,
+    "red1": 10
+   }
+  },
+  "bg3": {
+   "base": 48,
+   "colors": {
+    "edge": 9,
+    "gold0": 6,
+    "gold1": 7,
+    "gold2": 8,
+    "metal0": 1,
+    "metal1": 2,
+    "metal2": 3,
+    "metal3": 4,
+    "metal4": 5,
+    "shade": 10
+   }
+  },
+  "bg4": {
+   "base": 64,
+   "colors": {
+    "stars0": 1,
+    "stars1": 2,
+    "stars2": 3
+   }
+  },
+  "spr0": {
+   "base": 128,
+   "colors": {
+    "armor0": 2,
+    "armor1": 3,
+    "armor2": 4,
+    "armor3": 5,
+    "armor4": 6,
+    "edge": 1,
+    "glass0": 10,
+    "glass1": 11,
+    "glass2": 12,
+    "gunmetal0": 7,
+    "gunmetal1": 8,
+    "gunmetal2": 9,
+    "hot": 15,
+    "stripe0": 13,
+    "stripe1": 14
+   }
+  },
+  "spr1": {
+   "base": 144,
+   "colors": {
+    "crimson0": 7,
+    "crimson1": 8,
+    "crimson2": 9,
+    "crimson3": 10,
+    "edge": 1,
+    "reactor0": 11,
+    "reactor1": 12,
+    "reactor2": 13,
+    "reactor3": 14,
+    "shadow": 15,
+    "steel0": 2,
+    "steel1": 3,
+    "steel2": 4,
+    "steel3": 5,
+    "steel4": 6
+   }
+  },
+  "spr4": {
+   "base": 192,
+   "colors": {
+    "blue0": 1,
+    "blue1": 2,
+    "blue2": 3,
+    "blue3": 4,
+    "hot": 5
+   }
+  }
+ },
+ "rom": [
+  "field0",
+  "field1",
+  "field2",
+  "field3",
+  "field4",
+  "field5"
+ ],
+ "scenes": {
+  "belt": {
+   "h": 28,
+   "mx": 128,
+   "my": 28,
+   "pal": 2,
+   "w": 32
+  },
+  "citadel": {
+   "h": 28,
+   "mx": 128,
+   "my": 56,
+   "pal": 2,
+   "w": 32
+  },
+  "field": {
+   "h": 28,
+   "mx": 0,
+   "my": 0,
+   "pal": 1,
+   "w": 32
+  },
+  "fleet": {
+   "h": 28,
+   "mx": 32,
+   "my": 0,
+   "pal": 2,
+   "w": 32
+  },
+  "logo": {
+   "h": 6,
+   "mx": 96,
+   "my": 0,
+   "pal": 3,
+   "w": 32
+  },
+  "near": {
+   "h": 28,
+   "mx": 64,
+   "my": 0,
+   "pal": 4,
+   "w": 32
+  },
+  "storm": {
+   "h": 28,
+   "mx": 160,
+   "my": 28,
+   "pal": 2,
+   "w": 32
+  },
+  "water": {
+   "h": 28,
+   "mx": 192,
+   "my": 28,
+   "pal": 2,
+   "w": 32
+  },
+  "yard": {
+   "h": 28,
+   "mx": 224,
+   "my": 28,
+   "pal": 2,
+   "w": 32
+  }
+ },
+ "sprites": {
+  "boss00": {
+   "pal": 1,
+   "size": 32,
+   "tile": 832
+  },
+  "boss01": {
+   "pal": 1,
+   "size": 32,
+   "tile": 836
+  },
+  "boss02": {
+   "pal": 1,
+   "size": 32,
+   "tile": 840
+  },
+  "boss10": {
+   "pal": 1,
+   "size": 32,
+   "tile": 844
+  },
+  "boss11": {
+   "pal": 1,
+   "size": 32,
+   "tile": 896
+  },
+  "boss12": {
+   "pal": 1,
+   "size": 32,
+   "tile": 900
+  },
+  "carrier": {
+   "pal": 1,
+   "size": 16,
+   "tile": 686
+  },
+  "drone": {
+   "pal": 0,
+   "size": 16,
+   "tile": 680
+  },
+  "exhaust0": {
+   "pal": 4,
+   "size": 16,
+   "tile": 672
+  },
+  "exhaust1": {
+   "pal": 4,
+   "size": 16,
+   "tile": 674
+  },
+  "exhaust2": {
+   "pal": 4,
+   "size": 16,
+   "tile": 676
+  },
+  "exhaust3": {
+   "pal": 4,
+   "size": 16,
+   "tile": 678
+  },
+  "forge": {
+   "pal": 1,
+   "size": 16,
+   "tile": 782
+  },
+  "gunboat": {
+   "pal": 1,
+   "size": 32,
+   "tile": 768
+  },
+  "hero0": {
+   "pal": 0,
+   "size": 32,
+   "tile": 704
+  },
+  "hero1": {
+   "pal": 0,
+   "size": 32,
+   "tile": 708
+  },
+  "hero2": {
+   "pal": 0,
+   "size": 32,
+   "tile": 712
+  },
+  "hero3": {
+   "pal": 0,
+   "size": 32,
+   "tile": 716
+  },
+  "hero_nose": {
+   "pal": 0,
+   "size": 8,
+   "tile": 663
+  },
+  "interceptor": {
+   "pal": 1,
+   "size": 16,
+   "tile": 684
+  },
+  "leviathan": {
+   "pal": 1,
+   "size": 16,
+   "tile": 780
+  },
+  "meridian": {
+   "pal": 1,
+   "size": 16,
+   "tile": 804
+  },
+  "mine": {
+   "pal": 1,
+   "size": 8,
+   "tile": 664
+  },
+  "quarry": {
+   "pal": 1,
+   "size": 16,
+   "tile": 776
+  },
+  "rock": {
+   "pal": 1,
+   "size": 16,
+   "tile": 774
+  },
+  "scout": {
+   "pal": 1,
+   "size": 16,
+   "tile": 682
+  },
+  "tempest": {
+   "pal": 1,
+   "size": 16,
+   "tile": 778
+  },
+  "turret": {
+   "pal": 1,
+   "size": 16,
+   "tile": 772
+  }
+ },
+ "tiles": {},
+ "used": 998,
+ "version": 1
+}
